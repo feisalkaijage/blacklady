@@ -1,0 +1,28 @@
+{
+  "name": "Black Lady Luxury Handbags",
+  "short_name": "Black Lady",
+  "description": "Luxury handbags at affordable prices - delivered fast to your door",
+  "start_url": "/blacky/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#FFD700",
+  "orientation": "portrait-primary",
+  "scope": "/blacky/",
+  "icons": [
+    {
+      "src": "/blacky/uploads/pochi.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/blacky/uploads/pochi.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "lang": "en",
+  "dir": "ltr"
+}
